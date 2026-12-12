@@ -1,0 +1,7 @@
+Stockfish icon (2010-2020)
+
+Artist: Klein Maetschke
+Source: https://commons.wikimedia.org/wiki/File:Stockfish_icon_(2010-2020).png
+Original file source: https://github.com/daylen/stockfish-mac/blob/ab7f1379c49b41f9e176dd39cbc0022933eaf463/Stockfish/Images.xcassets/AppIcon.appiconset/512.png
+License: GNU General Public License, version 3 (GPL-3.0)
+License text: stockfish-icon.GPL-3.0.txt
